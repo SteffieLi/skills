@@ -37,12 +37,11 @@ Assign higher priority when a defect would:
 
 ## Suite Shape
 
-Include:
+Default Markdown output includes:
 
 1. Source/test basis.
 2. Assumptions and open questions.
-3. Coverage summary.
-4. Scenario groups.
-5. Test cases with risk and clear expected results.
-6. Automation candidates.
-7. Explicit out-of-scope items when requirements are unknown.
+3. Test cases with priority, risk, tags, and clear expected results.
+4. Explicit assumptions or open questions when requirements are unknown.
+
+Extended or test-plan outputs may also include coverage summary, scenario groups, automation candidates, and explicit out-of-scope items.

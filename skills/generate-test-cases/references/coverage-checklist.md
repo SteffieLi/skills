@@ -1,6 +1,6 @@
 # Coverage Checklist
 
-Use this checklist to pressure-test every generated suite. Include relevant cases across all applicable dimensions; do not force items that are clearly outside the feature scope. Include a short coverage summary naming the areas covered and deliberately excluded.
+Use this checklist to pressure-test every generated suite. Include relevant cases across all applicable dimensions; do not force items that are clearly outside the feature scope. For extended or test-plan outputs, include a short coverage summary naming the areas covered and deliberately excluded.
 
 ## Functional
 
@@ -63,7 +63,7 @@ Use this checklist to pressure-test every generated suite. Include relevant case
 
 ## Test Suite Balance
 
-- P0/P1 smoke cases prove the core business flow works.
+- P0/P1 cases tagged `smoke` prove the core business flow works.
 - P1/P2 negative cases prove common failures are handled safely.
 - Boundary and decision-table cases cover rules without exploding the suite.
 - Exploratory charters capture high-risk unknowns that scripted cases may miss.
